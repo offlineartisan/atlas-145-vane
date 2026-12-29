@@ -1,10 +1,16 @@
 # atlas-145-vane
 
-Rare public-domain MPE/MTS-ESP synth built specifically for wind/gestural controllers (EWI, Sylphyo)
+**Breath ribbon** · Control a reed instrument with breath and slide.
+
+![Atlas 145 Breath ribbon CLAP editor with Column, Reed, Noise and Breath controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Enkerli/Vane](https://github.com/Enkerli/Vane) (Unlicense) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Rare public-domain MPE/MTS-ESP synth built specifically for wind/gestural controllers (EWI, Sylphyo)
 
 ## Download (Linux & macOS CLAP)
 
